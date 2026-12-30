@@ -1,0 +1,7 @@
+name = "an-app-grok-lab"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-grok-lab.sorcora.com"
+custom_domain = true
